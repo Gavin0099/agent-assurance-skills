@@ -68,7 +68,7 @@ Technical delivery is tracked in [#1](https://github.com/Gavin0099/agent-assuran
 | P1–P6 | Local-only candidate for the first Professional SKU. It collects read-only public PR metadata, verifies revision binding and generates Markdown, JSON and HTML. Local P3/P4 prototypes cover bounded test-quality signals and opt-in synthetic QA observations. | Independent local review verified a byte-identical rebuild, 15 extracted core tests and 11 extension tests. Commercial terms and distribution remain open. The initial SKU covers P1/P2/basic P5. Advanced live agent tests, private-repo collection and broad test-quality coverage are outside its acceptance evidence. |
 | P7, B3–B5 | [Commercial validation #5](https://github.com/Gavin0099/agent-assurance-skills/issues/5) tracks costs, adoption and feedback. | Seller actions await owner approval. Customer metrics are unmeasured. Prioritize improvements and follow-on products after attributable feedback or sales. |
 
-## Game-art assurance candidate slice (owner requested 2026-12-30)
+### Game-art assurance candidate slice (owner requested 2026-12-30)
 
 **Scope:** add three independent, checkout-only assurance skills covering the ten upstream workflows in hd2d-world-builder, nb3-pixel-craft and agent-sprite-forge. Keep upstream sources pinned, preserve their license boundaries, and use read-only assessment as default. Do not vendor third-party code/art, install upstream tools, call APIs, spend credits, change Framework policy, or alter the existing published v0.1.0 bundle.
 
