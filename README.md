@@ -27,6 +27,18 @@ Start the agent in that project. Ask it to use the named skill and give it the t
 
 See [an example PR report](examples/sample-review-report.md), the [extraction and release plan](docs/public-extraction-validation.md), and the [reproducible evaluation cases](tests/evaluations/README.md).
 
+## Game-art assurance candidates (checkout only)
+
+These three independent candidates evaluate original game-art pipelines, without bundling image models, upstream tools or generated assets. They are not part of the published v0.1.0 Community bundle.
+
+| Candidate skill | Scope |
+| --- | --- |
+| [HD-2D World Builder Assurance](skills/hd2d-world-builder-assurance/SKILL.md) | Scene layout, graybox, layering, visibility and engine evidence |
+| [NB3 Pixel Craft Assurance](skills/nb3-pixel-craft-assurance/SKILL.md) | Characters, scenes, props and paper-doll layers |
+| [Agent Sprite Forge Assurance](skills/agent-sprite-forge-assurance/SKILL.md) | Sprites, video animation, maps, media routes and code art |
+
+[Candidate guide and pinned source inventory](docs/game-art-assurance-candidates.md). Standalone installs, behavioral trials and live tool qualification are pending. No change to the original v0.1.0 package allowlist.
+
 ## Evaluation
 
 In two synthetic repositories, the fixed rubric yielded Codex scores of 4/8 baseline and 8/8 with the skills, and Claude Code scores of 3/8 baseline and 5/8 with the skills. These trials exercised installed standalone skills in fresh sessions. Native plugin installs were checked separately. The scores describe traceability, analysis and evidence classification in these fixtures. [Evaluation records](tests/evaluations/README.md)

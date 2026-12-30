@@ -2,7 +2,7 @@
 <!-- governance-baseline: overridable -->
 <!-- baseline_version: 1.0.0 -->
 
-> **最後更新**: 2026-11-26
+> **最後更新**: 2026-12-30
 > **Owner**: Gavin0099
 > **Freshness**: Sprint (7d)
 > **Risk tier**: L2
@@ -67,6 +67,19 @@ Technical delivery is tracked in [#1](https://github.com/Gavin0099/agent-assuran
 | M0, M7, P0, B0–B1 | [Market research and product boundaries #8](https://github.com/Gavin0099/agent-assurance-skills/pull/8). Dated platform sources, candidate payout routes, comparable asking prices and scoped service drafts. | Account-level Taiwan payout eligibility and settlement, final licensing and price, and demand await evidence. Market research is a point-in-time snapshot. A recurring Dot feed has not been connected. |
 | P1–P6 | Local-only candidate for the first Professional SKU. It collects read-only public PR metadata, verifies revision binding and generates Markdown, JSON and HTML. Local P3/P4 prototypes cover bounded test-quality signals and opt-in synthetic QA observations. | Independent local review verified a byte-identical rebuild, 15 extracted core tests and 11 extension tests. Commercial terms and distribution remain open. The initial SKU covers P1/P2/basic P5. Advanced live agent tests, private-repo collection and broad test-quality coverage are outside its acceptance evidence. |
 | P7, B3–B5 | [Commercial validation #5](https://github.com/Gavin0099/agent-assurance-skills/issues/5) tracks costs, adoption and feedback. | Seller actions await owner approval. Customer metrics are unmeasured. Prioritize improvements and follow-on products after attributable feedback or sales. |
+
+## Game-art assurance candidate slice (owner requested 2026-12-30)
+
+**Scope:** add three independent, checkout-only assurance skills covering the ten upstream workflows in hd2d-world-builder, nb3-pixel-craft and agent-sprite-forge. Keep upstream sources pinned, preserve their license boundaries, and use read-only assessment as default. Do not vendor third-party code/art, install upstream tools, call APIs, spend credits, change Framework policy, or alter the existing published v0.1.0 bundle.
+
+| Slice | Acceptance evidence | State |
+| --- | --- | --- |
+| ART-A1 | Inventory ten upstream skills at named full commits, license/limitations review, distinct original self-contained skill directories | Candidate |
+| ART-A2 | Structural reference and package checks, existing distribution test regression, fixed positive/negative case specifications | Candidate |
+| ART-A3 | Real standalone installs and fresh independent model trials; selected authorized game-art pilot, actual artifact/target evidence | Pending |
+| ART-A4 | Owner decision on candidate adoption and separately authorized version/release scope | HOLD |
+
+[Candidate guide](docs/game-art-assurance-candidates.md) and [evaluation cases](tests/evaluations/game-art-assurance-cases.md). Technical follow-up belongs to #1; existing published release history remains intact.
 
 ## Backlog
 
